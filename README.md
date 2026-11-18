@@ -79,6 +79,17 @@ stop sharing or close the project. Listeners who are listening then see
 crash), the page retries, shows "Connection lost" after a few seconds, picks up
 again on its own if the studio comes back, and gives up after 2 minutes.
 
+## Listening inside a DAW: StudioRider Receiver
+
+StudioRider is made so that listeners need nothing but a web browser, and that
+stays the normal way to listen. If a listener would rather receive the stream
+inside their own DAW, to hear it next to their tracks or to record it, there is a
+dedicated companion plugin:
+**[StudioRider Receiver](https://github.com/Creme74/StudioRider-Receiver)**.
+It plays a StudioRider link and does nothing without one. It is a separate,
+optional project, still in its testing phase (Audio Unit, tested in Logic Pro
+only so far). Nothing changes for the studio, which shares the same link as usual.
+
 ## cloudflared
 
 The installer includes the latest cloudflared at the time it was made. The row
